@@ -1,0 +1,85 @@
+*{
+    color:#11365d !important;
+    font-weight: bold;
+}
+
+  .dropdown-rotate{
+    transform: rotate(90deg);
+    transition: transform 0.3s ease;
+  }
+
+  .rotate-right {
+    transform: rotate(270deg);
+    transition: transform 0.3s ease;
+  }
+  
+  .rotate-down {
+    transform: rotate(0deg);
+    transition: transform 0.3s ease;
+  }
+
+
+  .icon-spacing {
+    margin-right: 8px; /* or any px value */
+  }
+
+  .icon-sales:hover{
+    color:green;
+  }
+.nav-item{
+  font-size: small;
+ 
+}
+.nav-link:hover {
+  color: #28a745 !important; /* Green text */
+}
+button,span:hover {
+  color: #28a745 !important; /* Green text */
+}
+
+/* .custom-arrow {
+  transition: color 0.3s ease;
+}
+
+.custom-arrow:hover{
+  color: white ;
+} */
+
+div ul li a{
+  color: #11365d !important;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  transition: transform 0.3s ease;
+  transform: translateX(0); /* Default state: Sidebar is visible */
+}
+
+.sidebar.collapsed {
+  transform: translateX(-100%); /* When collapsed, move the sidebar off-screen */
+}
+
+/* Menu Icon Styles */
+.menu-icon {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: transparent;
+  border: none;
+  font-size: 30px;
+  color: white;
+  z-index: 1000;
+}
+
+.sidebar-collapsed + .menu-icon {
+  display: block; /* Menu icon will only show when sidebar is collapsed */
+}
+
+/* Sidebar Open/Close */
+.sidebar-open .sidebar {
+  transform: translateX(0);
+}
+
+.Sales{
+  text-decoration: none;
+}
